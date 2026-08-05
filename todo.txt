@@ -1,0 +1,12 @@
+todo
+keyboard picker shows only 1 key allowed or says can press one key at a time for shortcuts like win + L (DONE)
+restricted keys win + esc and ctrl + alt + r reserved for reload (DONE)
+app displays it won't work on admin apps and auto detect if its in program files or not and displays undismissible warning (DONE)
+minimal version with nothing but a text file and the ahk binary and a auto default config dropping by the installer script itself (DONE)
+screenshot embed idk like app name title and other things in exif like that minecraft mod did (UNRESONABLE)
+terminal launch supports command line args as well
+single instance calc needs more explanation (DONE)
+update the side bar to check for updates.(DONE)
+we are relying on win+shift+s to capture instead of ms-screenclip:
+mouse gestures https://github.com/Tebayaki/HotGestures - found it on ahk reddit
+can't register end + semicolon as a shortcut remap output combo
